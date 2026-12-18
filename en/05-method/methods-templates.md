@@ -9,8 +9,9 @@
 | A | First-party official material, or results of self-designed reproducible experiments | Stripe official blog; M1 blind-test data |
 | B | Verifiable third-party research, checkable data | arxiv papers; vendor research reports |
 | C | Industry opinion, anecdotes, single cases | Community discussion; press retellings |
+| Simulated (M) | Researcher-authorized mock data, used only to validate that methods and pipelines are executable | 2026-12 simulated baseline (M1/M2 first round) |
 
-Rules: C-grade evidence may only raise hypotheses, never support conclusions; upgrading a conclusion requires A or B evidence to replace it. Every conclusion is tagged `[YYYY-MM-DD][grade] source or experiment id`.
+Rules: C-grade evidence may only raise hypotheses, never support conclusions; upgrading a conclusion requires A or B evidence to replace it; **simulated (M) data must not serve as factual evidence and must not be used for hypothesis adjudication or business-decision commitment** — its conclusions may only be labeled "method validation". Every conclusion is tagged `[YYYY-MM-DD][grade] source or experiment id`.
 
 ## Conclusion Lifecycle
 

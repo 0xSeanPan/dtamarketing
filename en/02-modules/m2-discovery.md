@@ -1,6 +1,6 @@
 # M2 Discovery
 
-> Status: protocol frozen (`panel-question-set.md` v1.0); first baseline still not executed (Phase 0 gate blocker); domain attribution table v1.0 established | Last updated: 2026-11-07 | Framework: `../01-framework/research-framework.md`
+> Status: protocol frozen (`panel-question-set.md` v1.0 + 2026-12 v1.1 addendum); first baseline executed with **simulated data** (2026-12-18, including 7-day rolling), real data pending replacement; domain attribution table v1.0 established | Last updated: 2026-12-18 | Framework: `../01-framework/research-framework.md`
 
 ## 1. Definition
 
@@ -35,6 +35,9 @@ Crawler-log analysis: for owned or sample sites, track agent-crawler request vol
 
 ## 5. Current Conclusions
 
+- [2026-12][simulated] M2 first-round baseline (simulated data, method validation): core 26 questions × 3 platforms (ChatGPT / Perplexity / Doubao), 78 answers + 36 variance repeats (114 total); mention rate T2 80.8% / T1 74.4% / T4 53.8% / T3 41.0% / T6 30.8% / T5 15.4% / T8 7.7% / T7 5.1% / T9 3.8%; citation share ChatGPT T2 8.3% > T1 6.5%, Doubao T1 7.7% > T2 6.2% (platform order flips); cited domains C3+C4 account for 33%–47%, owned domains only 26%–36%; top-10 concentration ChatGPT 79% / Perplexity 66% / Doubao 83% — see `data/panel-202612/`; **method validation only, not factual conclusions, does not adjudicate hypotheses**
+- [2026-12][simulated] 7-day rolling (primary KPI): days cited in the last 7 days T2 6.7 / T1 6.3 / T4 5.0 / T3 4.3 / T6 4.3 / T5 2.7 / T7 2.0 / T8 1.3 / T9 1.0 (cross-platform mean); mention-set Jaccard 0.79–0.85 above citation-set 0.55–0.64, supporting "citation days as primary KPI, single-run citation share as secondary"
+- [2026-12][simulated] Protocol v1.1 corrections: the core set enumerated in v1.0 is actually 26 questions (the "30 questions" text was a typo), 114 runs per round (not 126); layer B fixed to B01–B15; v1.1 adds 7-day rolling and citation days as primary KPI
 - [2026-11][A] Adobe (2026-10-29 report, September data, 1T+ visits): AI-referral traffic to US retail sites +71% YoY (July +62% → September +71%, re-accelerating); AI-visitor conversion ran 90% higher than non-AI (the highest Adobe has measured; it was 9% lower in August 2025); revenue per visit +83% (the widest gap this year), time on site +73%, pages per visit +25%, add-to-cart rate +53%; Thanksgiving/Black Friday/Cyber Monday projected +159%/+95%/+88% YoY — the AI channel has moved from growth engine to the highest-quality standing channel
 - [2026-11][B] Ahrefs citation-stability study (2026-10-29; 5 platforms, 37,500 citations, 20 consecutive days): next-day disappearance 50% (AI Overviews), 58% (AI Mode), 59% (ChatGPT), 81% (Gemini), 83% (Copilot); about 75% of lost citations return within 20 days, half within 3 days; citations lasting 8+ days return 96–99% of the time, while 34–41% of one-day-only citations never return; ChatGPT repeated the exact same queries on only 26% of days, yet even with identical queries the cited domains changed 81% — **citation churn happens mainly after retrieval, at the selection stage; single point estimates cannot serve as KPIs**
 - [2026-11][B] Ahrefs mention-type correlation (2026-11-03; 260M prompts): Reddit mentions correlate with AI visibility at 0.75, above domain mentions (0.70), webpage mentions (0.70), and traffic factors — large-scale support for H3 (community-source leverage); Chinese contexts need re-testing via Zhihu/Xiaohongshu/Tieba
@@ -57,9 +60,9 @@ Citation share is this generation's "market share." If M2 yields a reproducible 
 
 ## 7. Next Steps
 
-1. **Top priority (gate blocker)**: execute the first baseline — core 30 questions × 3 platforms (ChatGPT, Perplexity, Doubao) + variance sample of 6 questions × 3 runs, per `panel-question-set.md` Section 4. Originally due 2026-10; still not executed
-2. **Protocol v1.1 amendment (no retroactive change to the frozen baseline)**: add "number of days cited in the last 7 days" (citation frequency) as the primary KPI; demote single-run citation share to a secondary metric; move the observation window to a rolling 7 days
-3. Review the domain attribution table (`domain-attribution.md` v1.0) quarterly and fold in first-round unattributed domains
-4. Build the monthly record and summary templates (entity × layer × platform × day) — daily granularity is required to support the frequency metric
-5. Add a naming-effect check to the panel: test "user names the brand first" vs "no brand named" question pairs to see whether the ppc.land 68.9% vs 2.1% gap reproduces on Chinese platforms
+1. **First baseline (simulated pipeline done, real data pending)**: run core 26 questions × 3 platforms + variance sample of 6 questions × 3 runs + 7-day rolling on live platforms under the same protocol, replacing the simulated data in `data/panel-202612/`
+2. Finalize protocol v1.1: core 26 questions, layer B B01–B15, 114 runs per round, 7-day rolling and citation days as primary KPI (definitions validated in the simulated run)
+3. Review the domain attribution table (`domain-attribution.md` v1.0) quarterly and fold in first-round unattributed domains (0 unattributed in the simulated round)
+4. The monthly record and summary templates (entity × layer × platform × day) are validated by `data/panel-202612/7day-rolling.md`
+5. Add a naming-effect check to the panel: test "user names the brand first" vs "no brand named" question pairs on the real first round
 6. Cross-check the self-built panel against Google Merchant Center's AI share-of-voice benchmark (where US data exists for the category)

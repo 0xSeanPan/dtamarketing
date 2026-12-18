@@ -137,3 +137,12 @@ Methodological basis: single-run AI-visibility results are sample estimates and 
 - The question set is frozen: rewording creates a new version (v1.1+); old data marked non-comparable
 - Entity list reviewed quarterly: add entities mentioned ≥5 times monthly that are not on the list
 - Category expansion: a second category copies this file's structure into a new file; this file is not modified
+
+## 8. v1.1 Addendum (2026-12-18; no retroactive change to frozen question text)
+
+- **Core-set count corrected**: v1.0 enumerates A 6 + B 15 + C 5 = **26 questions**; the "core 30 questions" text was a typo — v1.1 fixes it to 26, question text unchanged
+- **Layer B's 15 questions fixed to B01–B15** (previously not enumerated)
+- **Runs per round corrected**: 26 × 3 + 6 × 3 × 2 (repeats) = **114** (the old text computed 126 from 30 questions)
+- **Primary KPI change**: per the 2026-11 Ahrefs citation-stability finding, add "days cited in the last 7 days (citation frequency)" as the primary KPI and demote single-run citation share to secondary
+- **Observation window**: moves from a single run to **7-day rolling** (26 questions × 3 platforms daily; keep entity × layer × platform × day)
+- **Execution record**: 2026-12-18 ran the first round on simulated data (`02-模块/data/panel-202612/`, 8 platform-day records + `7day-rolling.md`), 0 unattributed domains; real data pending replacement

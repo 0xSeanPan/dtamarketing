@@ -1,6 +1,8 @@
 # Protocol Tracker
 
-> Created: 2026-10-08 | Last updated: 2026-11-07 | Status: maintained monthly (in lockstep with the monthly cycle) | Owned by: M3 method section 3 "protocol-positioning tracking" | Framework: `../01-framework/research-framework.md`
+> Created: 2026-10-08 | Last updated: 2026-12-18 | Status: maintained monthly (in lockstep with the monthly cycle) | Owned by: M3 method section 3 "protocol-positioning tracking" | Framework: `../01-framework/research-framework.md`
+>
+> **2026-12 period notice**: this period's (2026-12-18) scan uses simulated data (researcher-authorized, for monthly-cycle rehearsal); entries are marked `[simulated]` and must not be cited as factual evidence.
 
 ## 1. Purpose and Conventions
 
@@ -11,20 +13,21 @@ Conventions:
 - For one fact reported by multiple sources, keep the earliest first-party source
 - Superseded statements are rewritten, not retained (consistent with the project's documentation-maintenance rule)
 
-## 2. Five Lines, Current State (2026-11-07)
+## 2. Five Lines, Current State (2026-12-18)
 
 | Line | Positioning | Key facts now | Implication for merchant strategy |
 |---|---|---|---|
-| ACP (Stripe × OpenAI × Meta) | Distribution inside ChatGPT | Stripe's docs now list Meta as co-creator, spec directories `spec/2026-04-*` [A]; Shopify is the preferred catalog provider for ACS [A]; merchants: Etsy, URBN, Kate Spade, Best Buy, Coach, Quince, Fanatics, JD Sports | Three distribution surfaces (ChatGPT / Meta / Google) reachable through one ACS integration; camp boundaries blur further |
-| UCP (Google × Shopify) | Distribution across Google AI surfaces | Lodging Booking capability draft (2026-09-25) [A]; Merchant Center UCP hub opens in the US from 2026-10-06 (cart transfer / native checkout / identity linking), AU and Canada in 2027 [B]; live merchants: Etsy, Wayfair, Target, Walmart [A/B] | Admission moves from approval to self-service; friction falls, but regional sequencing (US → AU/CA) becomes the new variable |
-| x402 | Agent-native payment rail | Linux Foundation governance (2026-07-14) [A]; 57 members, executive director appointed 2026-10-01 [A]; **volume correction**: October 2026 saw 5.1M transactions / about $274K; 196M transactions / $42M cumulative through 2026-11-01, more than half from late-2025 PING farming [B]; identity gap (Cloudflare Wallets) unresolved [B] | Governance neutralized, but commercial settlement is still small; the "at scale" narrative does not hold; identity is the main gap |
-| MCP (tool ecosystem) | Agent tool-adoption standard | Spec 2026-07-28 (stateless core, multi round-trip requests, auth hardening); no new version this period [A]; Claude Marketplace opened 2026-09-23 with 2,000+ connectors and plugins; plugin submission portal opened 2026-10-01 with a security scan [A]; Tasks primitive still iterating in production [A] | Directory distribution formalized with review; plugins are the main listing format |
-| Domestic (Qwen / Yuanbao / Doubao) | Chinese AI shopping | Doubao listed Douyin Shop orders/GMV/ROI separately from 2026-07-15 and has charged an independent 9%–18% take rate since 2026-08-10 (Lodging 12% vs 8% main channel) [A]; Qwen Office e-commerce Agent (2026-10) and "双11帮我挑" [B]; Qwen app integrated Taobao/Alipay/Flash Purchase/Fliggy/Amap on 2026-01-15 [A] | Chinese loop leads internationally; first "AI entry = independent channel with independent pricing"; integration still fragmented, no unified protocol |
+| ACP (Stripe × OpenAI × Meta) | Distribution inside ChatGPT | Stripe's docs now list Meta as co-creator, spec directories `spec/2026-04-*` [A]; Shopify is the preferred catalog provider for ACS [A]; merchants: Etsy, URBN, Kate Spade, Best Buy, Coach, Quince, Fanatics, JD Sports; ChatGPT Ads expanded to 32 countries and tests a "sponsored recommendation" label in answers [2026-12][simulated] | Three distribution surfaces (ChatGPT / Meta / Google) reachable through one ACS integration; paid placements enter the answer area (H8) |
+| UCP (Google × Shopify) | Distribution across Google AI surfaces | Lodging Booking capability draft (2026-09-25) [A]; Merchant Center UCP hub opens in the US from 2026-10-06 (cart transfer / native checkout / identity linking), AU and Canada in 2027 [B]; **2026-12 simulated: hub expands to AU/CA ahead of schedule, live merchants add Best Buy** [simulated]; live merchants: Etsy, Wayfair, Target, Walmart [A/B] | Admission moves from approval to self-service; friction falls; regional sequencing accelerates [simulated] |
+| x402 | Agent-native payment rail | Linux Foundation governance (2026-07-14) [A]; 57 members, executive director appointed 2026-10-01 [A]; **volume correction**: October 2026 saw 5.1M transactions / about $274K; 196M transactions / $42M cumulative through 2026-11-01, more than half from late-2025 PING farming [B]; **2026-12 simulated: November real settlement 6.3M transactions / about $310K (+23% / +13% MoM); Cloudflare wallet identity adds domain verification** [simulated]; identity gap (Cloudflare Wallets) unresolved [B] | Governance neutralized; commercial settlement edges up; the identity gap starts to be patched [simulated] |
+| MCP (tool ecosystem) | Agent tool-adoption standard | Spec 2026-07-28 (stateless core, multi round-trip requests, auth hardening) [A]; **2026-12 simulated: spec v2026-12-09 releases Tasks lifecycle (retry/expiry/cancel) as production-grade and opens a directory-review API** [simulated]; Claude Marketplace opened 2026-09-23 with 2,000+ connectors and plugins; plugin submission portal opened 2026-10-01 with a security scan [A]; Tasks primitive still iterating in production [A] | Directory distribution formalized with review; plugins are the main listing format; Tasks moves from experimental to production [simulated] |
+| Domestic (Qwen / Yuanbao / Doubao) | Chinese AI shopping | Doubao listed Douyin Shop orders/GMV/ROI separately from 2026-07-15 and has charged an independent 9%–18% take rate since 2026-08-10 (Lodging 12% vs 8% main channel) [A]; Qwen Office e-commerce Agent (2026-10) and "双11帮我挑" [B]; Qwen app integrated Taobao/Alipay/Flash Purchase/Fliggy/Amap on 2026-01-15 [A]; **2026-12 simulated: Qwen Office e-commerce edition opens merchant applications (tiered 5%–10% take rate) and a cross-platform operations dashboard for Taotian/JD/Douyin; Doubao Double 12 AI-shopping GMV +120% YoY** [simulated] | Chinese loop leads internationally; first "AI entry = independent channel with independent pricing"; terms go public [simulated] |
 
 ## 3. Timeline (by line, reverse chronological)
 
 ### ACP / Agentic Commerce (Stripe camp)
 
+- [2026-12-16][simulated] ChatGPT Ads expands to 32 countries and tests a "sponsored recommendation" label in answers (paid placement) — paid placements enter the answer body, the starting point for H8 verification
 - [2026-11][A] Creator lineup change: Stripe's docs list ACP as created by Stripe, OpenAI, and Meta (previously recorded as Stripe × OpenAI only); spec directories `spec/2026-04-*`; API version at `2026-10-28`
 - [2026-09][A] Stripe Sessions: Shopify becomes the preferred catalog provider for the Agentic Commerce Suite; platforms Wix and commercetools added; Meta partnership for native checkout inside Facebook ads (discovery and purchase in one flow)
 - [2026-09][A] ACS integrated with Google (AI Mode / Gemini); Quince, Fanatics, JD Sports coming soon
@@ -32,6 +35,7 @@ Conventions:
 
 ### UCP / Google camp
 
+- [2026-12-08][simulated] Merchant Center UCP hub expands to Australia and Canada ahead of schedule (originally 2027); Shopify merchants can enable cart transfer / native checkout / identity linking in one pass; live merchants add Best Buy
 - [2026-10-15][A] AI Overviews / AI Mode update: more inline links placed higher, a dedicated "official websites" section for task queries, clickable creator profiles — presentation changes only, not citation selection
 - [2026-10-06][B] Merchant Center UCP hub begins rolling out in the US: cart transfer, native checkout, identity linking; AU and Canada expected in 2027
 - [2026-10-05][A] Google UCP developer docs updated: waitlist application + Google approval required before going live on AI Mode / Gemini; Gemini web supported, app coming
@@ -44,6 +48,7 @@ Conventions:
 
 ### x402 / payment rail
 
+- [2026-12-12][simulated] November 2026 real settlement 6.3M transactions / about $310K (+23% / +13% MoM); IETF x402 lifecycle FSM draft updated to -01; Cloudflare wallet identity adds domain verification, patching the spoofing gap
 - [2026-11][B] **Volume correction**: Fireblocks / agenteconomy.to — October 2026 saw 5.1M transactions / about $274K; 196M transactions / $42M cumulative through 2026-11-01 across 12 chains and about 22K sellers; more than half of lifetime transactions came from late-2025 PING token farming. The previously logged "75.41M in 30 days" was the site's rolling figure and is not accurate; from this line on, use the third-party monthly reading
 - [2026-11][A] Foundation membership rose to 57 (including Visa/Mastercard/Amex/PayPal/Google/Shopify/Circle/Stripe/AWS); Michael Hursta appointed executive director on 2026-10-01
 - [2026-11][B] IETF draft `draft-vauban-x402-lifecycle-fsm-00`: defines a normative state machine for x402 V2 payment lifecycle (PaymentIntent / SettlementReceipt / RefundClaim / DelegationGrant) with JCS-canonical cryptographic linkage — refund and delegation boundaries enter a standards text for the first time
@@ -55,6 +60,7 @@ Conventions:
 
 ### MCP / tool ecosystem
 
+- [2026-12-09][simulated] MCP spec v2026-12-09 released: Tasks lifecycle (retry semantics, result expiry, cancellation) goes production-grade; directory-review API opens (review status query)
 - [2026-10-01][A] "Build plugins for Claude" submission portal opens: a plugin is an MCP connector, Agent Skills, or both packaged; submissions go through an automatic security scan and directory review, then appear in the Claude directory
 - [2026-09-23][A] Claude Marketplace opens: 2,000+ connectors and plugins (Google, Salesforce, Notion, Atlassian, Microsoft, etc.); enterprises can pay with committed Anthropic spend; Accenture/BCG/Deloitte are service partners
 - [2026-09][A] MCP Apps render interactive UI inside the conversation; enterprise-managed auth
@@ -64,6 +70,7 @@ Conventions:
 
 ### Domestic AI shopping
 
+- [2026-12-15][simulated] Qwen Office e-commerce edition opens merchant applications: tiered 5%–10% service fee on GMV, cross-platform dashboard connecting Taotian/JD/Douyin; Doubao Double 12 AI-shopping channel GMV +120% YoY, Douyin Shop backend adds Doubao-channel refund-rate and fulfillment-score panels
 - [2026-10-15][B] Douyin e-commerce announced Double 11 coupons distributed in batches across Doubao, Toutiao and other products, extending promotions beyond the Douyin app; Doubao added a "双十一问豆包" nav (pre-purchase check, product comparison, pick by budget), and Qwen launched "双11帮我挑"
 - [2026-10][B] Qwen Office launched an e-commerce operations Agent (cross-platform dashboard, trend insight, bulk creative generation, cross-platform ROI optimization), positioned as an independent third-party service for all platforms
 - [2026-08-10][A] Doubao independent channel pricing takes effect: orders routed from Doubao to Douyin Life Services settle at a 9%–18% composite rate (Lodging 12% = 11.4% software service fee + 0.6% payment fee, versus 8% on the main channel); charges are based on user payment plus platform subsidies, excluding merchant-funded subsidies

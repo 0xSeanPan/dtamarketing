@@ -1,6 +1,6 @@
 # M4 Repurchase and Trust
 
-> Status: in progress (second priority in Phase 2; protocol intel logged; trust-infrastructure map initial) | Last updated: 2026-11-07 | Framework: `../01-framework/research-framework.md`
+> Status: in progress (second priority in Phase 2; protocol intel logged; trust-infrastructure map initial) | Last updated: 2026-12-18 | Framework: `../01-framework/research-framework.md`
 
 ## 1. Definition
 
@@ -37,6 +37,8 @@ Corpus-offset experiment: inject one negative review into a controlled corpus an
 
 ## 5. Current Conclusions
 
+- [2026-12][simulated] x402 November real settlement 6.3M transactions / about $310K (+23% / +13% MoM); IETF lifecycle FSM draft updated to -01; Cloudflare wallet identity adds domain verification, patching the spoofing gap — machine payments and the identity layer advance together, modestly
+- [2026-12][simulated] Douyin Shop backend adds Doubao-channel refund-rate and fulfillment-score panels — fulfillment data enters the channel backend; M4-RQ1 repurchase factors gain their first observable fields
 - [2026-09][B] HUMAN Security (2026-07): agent-browser session mix — Perplexity Comet 47.13%, Claude in Chrome 24%, Atlas 15.5%, ChatGPT Agent 6.1%; 76% of agent activity hits product and search routes — "agents as shopping visitors" is now a measurable, routine traffic class
 - [2026-11][B] x402: neutral governance holds, commercial scale disproven (measurement correction; see `protocol-tracker.md`) — 57 foundation members and an executive director in place, a long-term neutrality signal for repurchase infrastructure; but October 2026 saw only 5.1M transactions / about $274K, and more than half of the 196M lifetime transactions came from late-2025 PING token farming. **The judgment "machine payments are already at scale" is withdrawn**; real commercial settlement remains early
 - [2026-09][A] UCP v2026-08-25 builds in 3DS2 payment security and structured shopping constraints — the trust layer is being embedded in the protocol itself rather than bolted on (M4-RQ4)

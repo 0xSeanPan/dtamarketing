@@ -141,3 +141,7 @@ Scoring discipline: score against the Section 3 gold standards; every hallucinat
 - The question set is frozen: any rewording creates a new protocol version (v1.1+); old data marked non-comparable
 - Platform lineup changes are logged separately, not folded into protocol versions
 - Jumps caused by model-version upgrades are flagged in the summary and never averaged with earlier rounds
+
+## 9. Execution Record
+
+- **2026-12-18**: the first baseline ran with **simulated data** (researcher-authorized 2026-12-18, method validation only), filed under `02-模块/data/blindtest-202612/` (105 answers + 21 repeats). Two definition gaps surfaced for v1.1: (1) the core 15 questions contain no disambiguation item (Q8/Q18/Q28), so the disambiguation dimension is N/A this round; (2) E3 has no price question (Q23 substitutes retrieval recognition) and is scored across four dimensions — v1.1 should list E3 "retrieval recognition" separately. The real first round must replace the simulated data under the same protocol.

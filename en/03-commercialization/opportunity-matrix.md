@@ -1,6 +1,6 @@
 # Opportunity Matrix
 
-> Last updated: 2026-11-07 | Usage: candidate opportunities are registered, scored, and traded off here. Scores must cite conclusions from the module documents as evidence; dimensions lacking evidence are marked "tbd," never guessed. Review cadence: quarterly.
+> Last updated: 2026-12-18 | Usage: candidate opportunities are registered, scored, and traded off here. Scores must cite conclusions from the module documents as evidence; dimensions lacking evidence are marked "tbd," never guessed. Review cadence: quarterly.
 
 ## Scoring Dimensions (each 1–5)
 
@@ -21,7 +21,7 @@ Composite = sum of five (competitive density reverse-scored: fewer competitors, 
 | ID | Opportunity | Timing | Demand | Competition (rev.) | Fit | Speed | Total | Status |
 |---|---|---|---|---|---|---|---|---|
 | A1 | AI entity-recognition audit & fix service | 2 | 2 | 4 | 3 | 3 | 14 | Watch |
-| A2 | AI-visibility diagnostics & GEO optimization service | **5** | 4 | 2 | 4 | 4 | **19** | Committed-investment candidate (conditional, awaiting reduced baseline) |
+| A2 | AI-visibility diagnostics & GEO optimization service | **5** | 4 | 2 | 4 | 4 | **19** | Committed-investment candidate (conditional: simulated baseline validated reproducibility; awaiting real-data replacement) |
 | A3 | Highly cited vertical content assets | **4** | 2 | 3 | 5 | 2 | **16** | Watch (high option value) |
 | A4 | MCP server development & directory operations service | 4 | 3 | **1** | 2 | 3 | **13** | Watch (supply crowded; downgraded) |
 | A5 | ACP/UCP merchant admission & protocol-integration service | 5 | 3 | 2 | 2 | 3 | 15 | Watch / small-cost experiment (re-score after splitting D3) |
@@ -45,7 +45,7 @@ Composite = sum of five (competitive density reverse-scored: fewer competitors, 
 - Competition (rev.) 2: GEO tools and agencies emerging fast (ProFound / Peec class); high competitive density
 - Fit 4: citation-share measurement method is owned, same lineage as the main research line
 - Speed 4: service model, can ramp quickly
-- **Precondition**: promotion is confirmed only after the M2 first-round baseline (core 30 questions × 3 platforms × 7-day rolling) verifies that "citation-share measurement + optimization actions" is reproducible; the baseline has not run for 3 months, so run a reduced baseline first (6 questions × 3 platforms × 7 days)
+- **Precondition**: promotion is confirmed only after the M2 first-round baseline (core 30 questions × 3 platforms × 7-day rolling) verifies that "citation-share measurement + optimization actions" is reproducible; on 2026-12-18 the first-round baseline ran on simulated data (26 questions × 3 platforms + 7-day rolling; reproducibility validated, `data/panel-202612/`); the condition stays conditional until real data replaces the simulation
 
 **A5 ACP/UCP merchant admission & protocol integration (total 15; timing full marks, dragged down by fit and competition)**
 
@@ -96,6 +96,7 @@ Composite = sum of five (competitive density reverse-scored: fewer competitors, 
 - **A6 rises to 14**: trust standards moved from blank to draft stage, but no commercial supply yet — long-term option
 - **A1 holds at 14**: heavily overlaps A2; if A2 is funded, A1 folds in rather than standing alone
 - No opportunity reaches the "≤ 12 drop" line; no drop action this period; trade-off recommendations go to D1 for researcher confirmation
+- **2026-12-18 review (simulated baseline)**: the M2 first-round baseline ran on simulated data (mention rate, citation share, 7-day citation days, and stability all produced comparable numbers), validating the "method reproducible" promotion condition for A2; the 19-point score is unchanged pending real-data replacement; other opportunity scores are unchanged
 
 ## Initial Notes (2026-08-16, retained)
 

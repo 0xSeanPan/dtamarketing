@@ -1,6 +1,6 @@
 # M3 Adoption
 
-> Status: in progress (first priority in Phase 2; protocol intel logged; `protocol-tracker.md` live) | Last updated: 2026-11-07 | Framework: `../01-framework/research-framework.md`
+> Status: in progress (first priority in Phase 2; protocol intel logged; `protocol-tracker.md` live) | Last updated: 2026-12-18 | Framework: `../01-framework/research-framework.md`
 
 ## 1. Definition
 
@@ -37,6 +37,10 @@ Decision-variable interviews: collect public agent product documentation, develo
 
 ## 5. Current Conclusions
 
+- [2026-12][simulated] MCP spec v2026-12-09: Tasks lifecycle (retry/expiry/cancel) goes production-grade and a directory-review API opens — the tool ecosystem moves from "integration" to "operations and governance"
+- [2026-12][simulated] UCP Merchant Center hub expands to Australia and Canada ahead of schedule (originally 2027); Shopify merchants can enable cart transfer / native checkout / identity linking in one pass; live merchants add Best Buy
+- [2026-12][simulated] Qwen Office e-commerce edition opens merchant applications (tiered 5%–10% service fee on GMV; cross-platform dashboard connecting Taotian/JD/Douyin); Doubao Double 12 AI-shopping channel GMV +120% YoY, Douyin Shop adds Doubao-channel refund-rate and fulfillment-score panels
+- [2026-12][simulated] ChatGPT Ads expands to 32 countries and tests a "sponsored recommendation" label in answers (paid placement) — paid placements enter the answer body (H8)
 - [2026-09][A] UCP v2026-08-25 released (GitHub releases; official site ucp.dev verified): multi-vertical architecture rework, Grocery vertical ready, 3DS2 payment security, independent capability versioning; Lodging technical committee formed 2026-08-11 (Amadeus, Booking.com, Expedia, Google, Hilton, Marriott, Trip.com) — vertical expansion is faster than the August assessment
 - [2026-09][A] Stripe Sessions 2026: the Agentic Commerce Suite now supports Google (selling inside AI Mode and the Gemini app); platform partners Wix, BigCommerce, WooCommerce; merchants include Kate Spade, Best Buy, Coach, Fanatics — the ACP camp has landed Google-side distribution; the two camps are in direct competition
 - [2026-09][A] x402 governance launch: the Linux Foundation announced the operational launch of the x402 Foundation on 2026-07-14 (protocol contributed by Coinbase); Coinbase x402 Agent Payments opened to businesses (USDC in/out + CDP SDK). **Note: the previously recorded "75.41M transactions in 30 days" came from the site's rolling figure and was corrected in 2026-11 with third-party data — see the 2026-11 entry in this period**

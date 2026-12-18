@@ -1,6 +1,6 @@
 # Monitoring Source List
 
-> Last updated: 2026-11-07 | Usage: weekly sweep (~30 min); write valuable updates into the relevant module document and log one research-log line; delete dead sources without ceremony. Resolve "to verify" items into regular entries once confirmed.
+> Last updated: 2026-12-18 | Usage: weekly sweep (~30 min); write valuable updates into the relevant module document and log one research-log line; delete dead sources without ceremony. Resolve "to verify" items into regular entries once confirmed.
 
 ## Official Protocols and Specs (low frequency; major changes trigger the decision board directly)
 
@@ -53,5 +53,6 @@
 
 | Period | Coverage | Items logged | Dead sources / gaps |
 |---|---|---|---|
+| 2026-11-07 → 2026-12-18 | 5 official protocols, 5 platform classes, 8 research/data classes | Simulated data (researcher-authorized, all marked [simulated]): 5 protocol items, 2 platform items, 2 data items | Monthly-cycle rehearsal only, not factual evidence; real scanning resumes next period |
 | 2026-10-08 → 2026-11-07 | 5 official protocols, 5 platform classes, 8 research/data classes | 6 A-grade, 10 B-grade (details in M1–M4 conclusions and the research log) | HUMAN quarterly update missing; no new Perplexity merchant terms; no geo-citation-lab update; x402.org rolling-30-day figure proved inaccurate and was replaced by third-party data |
 | 2026-09-01 → 2026-10-08 | Same scope | 16 A/B items | Details in the 2026-10-08 entries of `../00-management/research-log.md` |

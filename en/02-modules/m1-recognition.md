@@ -1,6 +1,6 @@
 # M1 Recognition
 
-> Status: protocol frozen (`blind-test-protocol.md` v1.0); first baseline still not executed (Phase 0 gate blocker, deferred for 3 consecutive months) | Last updated: 2026-11-07 | Framework: `../01-framework/research-framework.md`
+> Status: protocol frozen (`blind-test-protocol.md` v1.0); first baseline executed with **simulated data** (2026-12-18, method validation), real data pending replacement | Last updated: 2026-12-18 | Framework: `../01-framework/research-framework.md`
 
 ## 1. Definition
 
@@ -34,6 +34,8 @@ Variable control: measure the baseline first, then intervene with one content va
 
 ## 5. Current Conclusions
 
+- [2026-12][simulated] M1 first-round baseline (simulated data, method validation): 105 answers (core 15 questions × 5 retrieval platforms + × 2 parameter platforms) ran the scoring sheet end to end; recognition-accuracy gradient E1 Dyson 94.4% / E2 Roborock 88.0% / E3 this project's site 45.0% (retrieval average), parameter mode 91.0% / 84.0% / 0%; retrieval gain for E3 reached +45.0pp; 11 of 13 hallucinations (84.6%) fell on E3 — data in `data/blindtest-202612/`; **method validation only, not factual conclusions, does not adjudicate hypotheses**
+- [2026-12][simulated] Protocol executability gaps (v1.1 fix items): the core 15 questions contain no disambiguation item (Q8/Q18/Q28), so the disambiguation dimension is N/A this round; E3 has no price question (Q23 substitutes retrieval recognition) and is scored across four dimensions; v1.1 should list "retrieval recognition" separately for E3
 - [2026-11][A] Adobe Citation Readability Score (published 2026-10-29; 1T+ visits and 100M SKUs): the average US retail homepage has only 63% of its content effectively readable and citable by AI; Electronics scores 79% (category pages 79%, customer-service pages 78%), Grocery 55%, General Merchandise homepages 40% — "explanatory content" (specs, buying guides, FAQs, return policies) scores highest, navigation/promotion-heavy layouts lowest. First large-scale quantitative anchor, directly supporting M1-RQ2 (content form affects recognition)
 - [2026-11][B] No new first-party llms.txt statement from any platform this period; the M1-RQ3 verdict stands (2026-10 conclusion remains valid). The topic is now a low-frequency watch item
 - [2026-09][B] llms.txt adoption: ~5.6–5.9% of the top 10,000 sites deploy a valid file (two independent tallies concur); third-party analysis finds no significant correlation with AI citations
@@ -46,7 +48,8 @@ Recognition is the foundation of every external promise. If M1 shows that struct
 
 ## 7. Next Steps
 
-1. **Top priority (gate blocker)**: execute the first baseline — core 15 questions × 5 platforms (retrieval mode) + 15 questions × 2 platforms (parameter mode), per the execution matrix in `blind-test-protocol.md` Section 5. Originally due 2026-09; not executed this month either
-2. Verify the gold-standard fact sheets before execution (`blind-test-protocol.md` Section 3; researcher confirms line by line) — the only prerequisite to starting the baseline
-3. Align the "parseability" dimension of the M1 scoring sheet with the Adobe Citation Readability Score benchmark (63%) — calibration only; do not alter the frozen prompt set
-4. When an own-business entity appears, add it as E4 (slot reserved) and retest with the same structure
+1. **First baseline (simulated pipeline done, real data pending)**: run core 15 questions × 5 platforms (retrieval) + × 2 platforms (parameter) on live platforms under the same protocol, replacing the simulated data in `data/blindtest-202612/`; simulated results are a method check only
+2. Verify the gold-standard fact sheets before execution (`blind-test-protocol.md` Section 3; researcher confirms line by line) — still required before the real run
+3. Protocol v1.1 amendment: add disambiguation items when expanding to the full 30 questions; list E3 "retrieval recognition" as its own dimension; fix the "E3 scored on four dimensions" convention
+4. Align the "parseability" dimension of the M1 scoring sheet with the Adobe Citation Readability Score benchmark (63%) — calibration only; do not alter the frozen prompt set
+5. When an own-business entity appears, add it as E4 (slot reserved) and retest with the same structure
